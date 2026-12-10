@@ -7,6 +7,7 @@
 - Institución: Duoc UC
 - Proyecto: Pewma Arcade - Juego 2048
 - Región AWS: us-east-1
+- Prefijo de recursos AWS: pewma-fd-
 
 ## Descripción
 
